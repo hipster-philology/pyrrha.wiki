@@ -5,3 +5,4 @@ This wiki contains useful resources you might be interested in, such as allowed 
 ## Ancient French
 
 - [List of Allowed Lemma](https://github.com/hipster-philology/pandora-postcorrect-app/wiki/FRO-:-List-of-allowed-lemmas)
+- [List of Allowed Morph](https://github.com/hipster-philology/pandora-postcorrect-app/wiki/FRO-:-List-of-allowed-morph-%5BCattex2009_max-simplifi%C3%A9%5D)
