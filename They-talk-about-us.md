@@ -1,0 +1,1 @@
+* Ceresato, F. (2021). L’analisi lessicale dell’" Entrée d’Espagne": bilancio di una prima sperimentazione. Francigena, 7. [Link](https://www.francigena-unipd.com/index.php/francigena/article/view/71)
