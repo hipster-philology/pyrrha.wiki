@@ -1,1 +1,3 @@
 * Ceresato, F. (2021). L’analisi lessicale dell’" Entrée d’Espagne": bilancio di una prima sperimentazione. Francigena, 7. [Link](https://www.francigena-unipd.com/index.php/francigena/article/view/71)
+* Vidal-Gorène, C., Decours-Perez, A., Queuche, B., Ouzounian, A., & Riccioli, T. (2021). Digitalization and Enrichment of the Նոր Բառգիրք Հայկազեան Լեզուի: Work in Progress for Armenian Lexicography. Journal of the Society for Armenian Studies, 27(2), 224-244. [Link](https://brill.com/view/journals/jsas/27/2/article-p224_4.xml)
+* Meelen, M., & i Campeny, A. P. (2021). Old Catalan Morphosyntax: Developing an Annotated Corpus. Journal of Open Humanities Data, 7. [Link](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.54/)
